@@ -1,0 +1,17 @@
+{
+  "itemGroup.crystalforest": "Crystal Forest",
+  "biome.crystalforest.crystal_forest": "Crystal Forest",
+  "block.crystalforest.crystal_log": "Crystal Log",
+  "block.crystalforest.crystal_planks": "Crystal Planks",
+  "block.crystalforest.crystal_leaves": "Crystal Leaves",
+  "block.crystalforest.crystal_sapling": "Crystal Sapling",
+  "block.crystalforest.crystal_block": "Crystal Block",
+  "block.crystalforest.crystal_bricks": "Crystal Bricks",
+  "item.crystalforest.crystal_shard": "Crystal Shard",
+  "entity.crystalforest.shardling": "Shardling",
+  "item.crystalforest.shardling_spawn_egg": "Shardling Spawn Egg",
+  "entity.crystalforest.crystal_stag": "Crystal Stag",
+  "item.crystalforest.crystal_stag_spawn_egg": "Crystal Stag Spawn Egg",
+  "entity.crystalforest.crystal_crawler": "Crystal Crawler",
+  "item.crystalforest.crystal_crawler_spawn_egg": "Crystal Crawler Spawn Egg"
+}

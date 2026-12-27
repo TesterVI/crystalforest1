@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "crystalforest:crystal_log"
+    }
+  },
+  "result": {
+    "id": "crystalforest:crystal_planks",
+    "count": 4
+  }
+}
